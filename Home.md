@@ -1,0 +1,3 @@
+Welcome to the 4Bit-Signed-ALU-Design-ModelSim wiki!
+
+I'm designing a 4-bit signed Arithmetic Logic Unit (ALU) using NMOS technology in ModelSim. In this project, I'm creating a digital circuit capable of performing a wide range of operations, including addition, subtraction, multiplication, and division, all on signed 4-bit binary numbers. It's a comprehensive demonstration of my skills in digital design and simulation
